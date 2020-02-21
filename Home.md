@@ -29,7 +29,7 @@ Solutions:
 
 * If this fails, or you want to update CRAN packages only, select `2` (CRAN packages only). 
 
-* To install or update `LogFSM' only, select `3` (None). If `LogFSM` was built and tested with more recent packages, this procedure can lead to errors. 
+* To install or update `LogFSM` only, select `3` (None). If `LogFSM` was built and tested with more recent packages, this procedure can lead to errors. 
 
 ## Background
 
