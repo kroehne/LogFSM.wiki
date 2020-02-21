@@ -31,7 +31,7 @@ Solutions:
 
 * To install or update `LogFSM` only, select `3` (None). If `LogFSM` was built and tested with more recent packages, this procedure can lead to errors. 
 
-Thanks to @beckerbenj for mentioning potential problems.
+Thanks to [@beckerbenj](https://github.com/beckerbenj/) for mentioning potential problems.
 
 ## Background
 
