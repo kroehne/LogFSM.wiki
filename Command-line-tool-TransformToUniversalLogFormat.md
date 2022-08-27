@@ -1,6 +1,6 @@
 The command line tool 'TransformToUniversalLogFormat' provides access to the routines implemented in LogFSM for converting log data outside the R environment. It is part of the [Releases](https://github.com/kroehne/LogFSM/releases) of LogFSM and can be downloaded as ZIP archive *TransformToUniversalLogFormat_Command_Line_Tools_Multi_OS_{Version}.zip*, containing the compiled binary for the platforms Windows, MacOS and Linux. 
 
-Usage: 
+## Usage
 
 1) First, save the raw data to a directory (input). 
 2) Then create a directory where the converted log data will be stored. 
@@ -16,6 +16,25 @@ In addition, at least one output format must be specified.  The output format is
    - s / stata: Output file name for the generated universal log format, type Stata (i.e., absolute path to the zip file containing log data as Stata files, one file for each event type). 
    - p / spss: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
    - o / xlsx: Output file name for the generated universal log format, type  open office XLSX (i.e., absolute path to XLSX file containing log data, one sheet for each event type).
+
+Finally, further parameters can be specified (optional).
+  
+  - m / mask: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
+  - v / verbose: Request verbose output messages.
+  - e / excludedelements: Element names (i.e., items, units or tasks), that should be ignored.
+  - f / flags: Optional flags to be used for the specific transformation (described in section 'Log Formats' below).
+
+Example
+
+<pre>
+TransformToUniversalLogFormat -i D:/demo/in/ -z D:/demo/out/zcsv.zip -x D:demo/out/xes.zip -r taopci01a -f SERIALIZERAWXMLZIP -v
+</pre>
+
+## Log Formats
+ 
+
+
+
 
 
 
