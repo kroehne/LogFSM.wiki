@@ -86,6 +86,21 @@ If the parameter <code>w / web</code> is specified, the tool ties to download da
 
 ## Output Formats
 
+### Zipped CSV 
+
+<code>z / zcsv</code>: If a filename provided to this argument, log data are provided as zip archive with csv files. A table listing all log events (<code>Log.csv/code>) and one table for each event type will be provided (<code>Log.{Event Type}.csv</code>).
+
+Optional Flags:
+
+- <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (<code>FlatAndSparseLogDataTable.csv</code>). 
+- <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (<code>Results.csv</code>).  
+
+Optional Parameter: 
+
+- <code>outputtimestampformatstring</code>: Format string used to format time stamps (default is "dd.MM.yyyy HH:mm:ss.fff")
+- <code>outputrelativetimeformatstring</code>: Format string used to format relative time stamps (if not specified, the relative time will be reported in total milliseconds)
+
+
 ## Flags & Arguments
 
 Flags: 
