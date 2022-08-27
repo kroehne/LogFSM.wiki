@@ -4,7 +4,18 @@ Usage:
 
 1) First, save the raw data to a directory (input). 
 2) Then create a directory where the converted log data will be stored. 
-3) Now call the command target tool, and specify the following parameters: 
+3) Call the command target tool, and specify the following parameters: 
 
    - i / input: the absolute path to the input folder.
    - r / rawformat: specify the raw format (either 'ibsdraw01a', 'nepsrawv01a', 'irtlibv01a', 'ibfirebase01a', 'taopci01a', 'pisabqzip01a', 'pisabqzip01b', 'pisabqzip01c' or 'eeibraprawv01a')
+
+In addition, at least one output format must be specified.  The output format is selected by specifying a file name for the data in the corresponding format:
+
+   - z / zcsv: Output file name for the generated universal log format, type zip-compressed CSV (i.e., absolute path to the zip file containing log data as CSV files, one file for each event type).
+   - x / xes: Output file name for the generated log file, type XES (i.e., absolute path to the XES file containing log data as .gzip file, if flag SERIALIZERAWXML is not provided, or as .xml file otherwise).
+   - s / stata: Output file name for the generated universal log format, type Stata (i.e., absolute path to the zip file containing log data as Stata files, one file for each event type). 
+   - p / spss: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
+   - o / xlsx: Output file name for the generated universal log format, type  open office XLSX (i.e., absolute path to XLSX file containing log data, one sheet for each event type).
+
+
+
