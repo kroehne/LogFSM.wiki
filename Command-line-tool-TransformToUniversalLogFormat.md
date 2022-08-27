@@ -22,7 +22,7 @@ Finally, further parameters can be specified (optional).
   - m / mask: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
   - v / verbose: Request verbose output messages.
   - e / excludedelements: Element names (i.e., items, units or tasks), that should be ignored.
-  - f / flags: Optional flags to be used for the specific transformation (described in section 'Log Formats' below).
+  - f / flags: Optional flags to be used for the specific transformation (described in sections 'Input Formats' and 'Output Formats' below).
 
 Example
 
@@ -30,8 +30,21 @@ Example
 TransformToUniversalLogFormat -i D:/demo/in/ -z D:/demo/out/zcsv.zip -x D:demo/out/xes.zip -r taopci01a -f SERIALIZERAWXMLZIP -v
 </pre>
 
-## Log Formats
- 
+## Input Formats
+
+### ItemBuilder Static Delivery (IBSD)
+
+<pre>/r ibsdraw01a</pre>: Data stored as jsonl files as provided by the online deployment software IBSD.
+
+Optional Arguments: 
+
+ - w / web: URL for download data. 
+ - u / user: User name for web access.
+ - p / password: Password for web access. 
+
+If the parameter <pre>w / web</pre> is specified, the tool ties to download data from the IBSD webserver using  <pre>u / user</pre> and  <pre>p / password</pre>.
+
+## Output Formats
 
 
 
