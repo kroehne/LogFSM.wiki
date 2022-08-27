@@ -2,3 +2,9 @@ The command line tool 'TransformToUniversalLogFormat' provides access to the rou
 
 Usage: 
 
+1) First, save the raw data to a directory (input). 
+2) Then create a directory where the converted log data will be stored. 
+3) Now call the command target tool, and specify the following parameters: 
+
+   - i / input: the absolute path to the input folder.
+   - r / rawformat: specify the raw format (either 'ibsdraw01a', 'nepsrawv01a', 'irtlibv01a', 'ibfirebase01a', 'taopci01a', 'pisabqzip01a', 'pisabqzip01b', 'pisabqzip01c' or 'eeibraprawv01a')
