@@ -6,23 +6,23 @@ The command line tool 'TransformToUniversalLogFormat' provides access to the rou
 2) Then create a directory where the converted log data will be stored. 
 3) Call the command target tool, and specify the following parameters: 
 
-   - i / input: the absolute path to the input folder.
-   - r / rawformat: specify the raw format (either 'ibsdraw01a', 'nepsrawv01a', 'irtlibv01a', 'ibfirebase01a', 'taopci01a', 'pisabqzip01a', 'pisabqzip01b', 'pisabqzip01c' or 'eeibraprawv01a')
+   - <code>i / input</code>: the absolute path to the input folder.
+   - <code>r / rawformat</code>: specify the raw format (either 'ibsdraw01a', 'nepsrawv01a', 'irtlibv01a', 'ibfirebase01a', 'taopci01a', 'pisabqzip01a', 'pisabqzip01b', 'pisabqzip01c' or 'eeibraprawv01a')
 
 In addition, at least one output format must be specified.  The output format is selected by specifying a file name for the data in the corresponding format:
 
-   - z / zcsv: Output file name for the generated universal log format, type zip-compressed CSV (i.e., absolute path to the zip file containing log data as CSV files, one file for each event type).
-   - x / xes: Output file name for the generated log file, type XES (i.e., absolute path to the XES file containing log data as .gzip file, if flag SERIALIZERAWXML is not provided, or as .xml file otherwise).
-   - s / stata: Output file name for the generated universal log format, type Stata (i.e., absolute path to the zip file containing log data as Stata files, one file for each event type). 
-   - p / spss: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
-   - o / xlsx: Output file name for the generated universal log format, type  open office XLSX (i.e., absolute path to XLSX file containing log data, one sheet for each event type).
+   - <code>z / zcsv</code>: Output file name for the generated universal log format, type zip-compressed CSV (i.e., absolute path to the zip file containing log data as CSV files, one file for each event type).
+   - <code>x / xes</code>: Output file name for the generated log file, type XES (i.e., absolute path to the XES file containing log data as .gzip file, if flag SERIALIZERAWXML is not provided, or as .xml file otherwise).
+   - <code>s / stata</code>: Output file name for the generated universal log format, type Stata (i.e., absolute path to the zip file containing log data as Stata files, one file for each event type). 
+   - <code>p / spss</code>: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
+   - <code>o / xlsx</code>: Output file name for the generated universal log format, type  open office XLSX (i.e., absolute path to XLSX file containing log data, one sheet for each event type).
 
 Finally, further parameters can be specified (optional).
   
-  - m / mask: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
-  - v / verbose: Request verbose output messages.
-  - e / excludedelements: Element names (i.e., items, units or tasks), that should be ignored.
-  - f / flags: Optional flags to be used for the specific transformation (described in sections 'Input Formats' and 'Output Formats' below).
+  - <code>m / mask</code>: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
+  - <code>v / verbose</code>: Request verbose output messages.
+  - <code>e / excludedelements</code>: Element names (i.e., items, units or tasks), that should be ignored.
+  - <code>f / flags</code>: Optional flags to be used for the specific transformation (described in sections 'Input Formats' and 'Output Formats' below).
 
 Example
 
