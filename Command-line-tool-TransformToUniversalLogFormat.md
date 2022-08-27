@@ -14,7 +14,7 @@ In addition, at least one output format must be specified.  The output format is
    - <code>z / zcsv</code>: Output file name for the generated universal log format, type zip-compressed CSV (i.e., absolute path to the zip file containing log data as CSV files, one file for each event type).
    - <code>x / xes</code>: Output file name for the generated log file, type XES (i.e., absolute path to the XES file containing log data as .gzip file, if flag SERIALIZERAWXML is not provided, or as .xml file otherwise).
    - <code>s / stata</code>: Output file name for the generated universal log format, type Stata (i.e., absolute path to the zip file containing log data as Stata files, one file for each event type). 
-   - <code>p / spss</code>: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
+   - <code>q / spss</code>: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
    - <code>o / xlsx</code>: Output file name for the generated universal log format, type  open office XLSX (i.e., absolute path to XLSX file containing log data, one sheet for each event type).
 
 Finally, further parameters can be specified (optional).
@@ -88,7 +88,7 @@ If the parameter <code>w / web</code> is specified, the tool ties to download da
 
 ### Zipped CSV 
 
-<code>z / zcsv</code>: If a filename provided to this argument, log data are provided as zip archive with csv files. A table listing all log events (<code>Log.csv/code>) and one table for each event type will be provided (<code>Log.{Event Type}.csv</code>). CSV files are created using ";" as separator. 
+<code>z / zcsv</code>: If a filename provided to this argument, log data are provided as zip archive with csv files. A table listing all log events (<code>Log.csv/code>) and one table for each event type will be provided (<code>Log.{Event Type}.csv</code>). CSV files are created using ";" as the separator. 
 
 Optional Flags:
 
@@ -100,6 +100,18 @@ Optional Parameter:
 - <code>outputtimestampformatstring</code>: Format string used to format time stamps (default is "dd.MM.yyyy HH:mm:ss.fff")
 - <code>outputrelativetimeformatstring</code>: Format string used to format relative time stamps (if not specified, the relative time will be reported in total milliseconds)
 
+### Zipped Stata
+
+### Zipped SPSS
+
+### XES
+
+### XLSX
+
+Optional Flags:
+
+- <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (sheet 'FlatAndSparseLogDataTable'). 
+- <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (sheet 'Results').  
 
 ## Flags & Arguments
 
