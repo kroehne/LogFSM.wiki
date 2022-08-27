@@ -88,7 +88,7 @@ If the parameter <code>w / web</code> is specified, the tool ties to download da
 
 ### Zipped CSV 
 
-<code>z / zcsv</code>: If a filename provided to this argument, log data are provided as zip archive with csv files. A table listing all log events (<code>Log.csv/code>) and one table for each event type will be provided (<code>Log.{Event Type}.csv</code>).
+<code>z / zcsv</code>: If a filename provided to this argument, log data are provided as zip archive with csv files. A table listing all log events (<code>Log.csv/code>) and one table for each event type will be provided (<code>Log.{Event Type}.csv</code>). CSV files are created using ";" as separator. 
 
 Optional Flags:
 
