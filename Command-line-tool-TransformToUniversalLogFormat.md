@@ -17,14 +17,14 @@ In addition, at least one output format must be specified.  The output format is
    - <code>q / spss</code>: Output file name for the generated universal log format, type SPSS / PSPP (i.e., absolute path to the zip file containing log data as SPSS / PSPP files, one file for each event type).
    - <code>o / xlsx</code>: Output file name for the generated universal log format, type  open office XLSX (i.e., absolute path to XLSX file containing log data, one sheet for each event type).
 
-Finally, further parameters can be specified (optional).
+Finally, further parameters can be specified (optional):
   
   - <code>m / mask</code>: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
   - <code>v / verbose</code>: Request verbose output messages.
   - <code>e / excludedelements</code>: Element names (i.e., items, units or tasks), that should be ignored.
   - <code>f / flags</code>: Optional flags to be used for the specific transformation (described in section 'Flags & Arguments' below).
 
-Example
+Example Call:
 
 <pre>
 TransformToUniversalLogFormat -i D:/demo/in/ -z D:/demo/out/zcsv.zip -x D:demo/out/xes.zip -r taopci01a -f SERIALIZERAWXMLZIP -v
@@ -36,7 +36,7 @@ TransformToUniversalLogFormat -i D:/demo/in/ -z D:/demo/out/zcsv.zip -x D:demo/o
 
 <code>/r ibsdraw01a</code>: Data stored as jsonl files as provided by the online deployment software IBSD.
 
-Optional Parameter: 
+Optional Parameters: 
 
  - <code>w / web</code>: URL for download data. 
  - <code>u / user</code>: User name for web access.
@@ -50,7 +50,7 @@ If the parameter <code>w / web</code> is specified, the tool ties to download da
 
 If the parameter <code>w / web</code> is specified, the tool ties to download data from the IRTlib webserver using  <code>k / key</code> as API key. Downloaded data are stored in the specified input folder before applying the requested data format transformation. 
 
-Optional Parameter: 
+Optional Parameters: 
  - <code>w / web</code>: URL for download data. 
  - <code>k / key</code>: API-Key for web access. 
  - Time offset via <code>a / arguments</code>: It is possible to define <code>?utcoffset=1</code> to specify a time offset. 
@@ -59,7 +59,7 @@ Optional Parameter:
 
 <code>/r ibfirebase01a</code>: Data stored in a firebase database by an experimental firebase hosting for CBA ItemBuilder items. 
 
-Optional Parameter: 
+Optional Parameters: 
 
  - <code>w / web</code>: URL for download data. 
  - <code>u / user</code>: User name for web access.
@@ -95,14 +95,40 @@ Optional Flags:
 - <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (<code>FlatAndSparseLogDataTable.csv</code>). 
 - <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (<code>Results.csv</code>).  
 
-Optional Parameter: 
+Optional Parameters: 
 
-- <code>outputtimestampformatstring</code>: Format string used to format time stamps (default is "dd.MM.yyyy HH:mm:ss.fff")
-- <code>outputrelativetimeformatstring</code>: Format string used to format relative time stamps (if not specified, the relative time will be reported in total milliseconds)
+- <code>outputtimestampformatstring</code>: Format string used to format timestamps (default is "dd.MM.yyyy HH:mm:ss.fff")
+- <code>outputrelativetimeformatstring</code>: Format string used to format relative timestamps (if not specified, the relative time will be reported in total milliseconds)
 
 ### Zipped Stata
+ 
+<code>s / stata</code>: If a filename is provided to this argument, log data are provided as zip archive with stata files. A table listing all log events (<code>Log.dta/code>) and one table for each event type will be provided (<code>Log.{Event Type}.dta</code>). Stata files are provided in Stata Version 13 file format. 
 
+Optional Flags:
+
+- <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (<code>FlatAndSparseLogDataTable.dta</code>). 
+- <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (<code>Results.dta</code>).  
+
+Optional Parameters: 
+
+- <code>outputtimestampformatstring</code>: Format string used to format timestamps (default is "dd.MM.yyyy HH:mm:ss.fff")
+- <code>outputrelativetimeformatstring</code>: Format string used to format relative timestamps (if not specified, the relative time will be reported in total milliseconds)
+ 
 ### Zipped SPSS
+
+
+<code>q / spss</code>: If a filename is provided to this argument, log data are provided as zip archive with SPSS files. A table listing all log events (<code>Log.sav/code>) and one table for each event type will be provided (<code>Log.{Event Type}.sav</code>).  
+
+Optional Flags:
+
+- <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (<code>FlatAndSparseLogDataTable.sav</code>). 
+- <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (<code>Results.sav</code>).  
+
+Optional Parameters: 
+
+- <code>outputtimestampformatstring</code>: Format string used to format timestamps (default is "dd.MM.yyyy HH:mm:ss.fff")
+- <code>outputrelativetimeformatstring</code>: Format string used to format relative timestamps (if not specified, the relative time will be reported in total milliseconds)
+ 
 
 ### XES
 
