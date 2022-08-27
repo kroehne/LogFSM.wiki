@@ -22,7 +22,7 @@ Finally, further parameters can be specified (optional).
   - <code>m / mask</code>: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
   - <code>v / verbose</code>: Request verbose output messages.
   - <code>e / excludedelements</code>: Element names (i.e., items, units or tasks), that should be ignored.
-  - <code>f / flags</code>: Optional flags to be used for the specific transformation (described in sections 'Input Formats' and 'Output Formats' below).
+  - <code>f / flags</code>: Optional flags to be used for the specific transformation (described in section 'Flags & Arguments' below).
 
 Example
 
@@ -36,18 +36,35 @@ TransformToUniversalLogFormat -i D:/demo/in/ -z D:/demo/out/zcsv.zip -x D:demo/o
 
 <code>/r ibsdraw01a</code>: Data stored as jsonl files as provided by the online deployment software IBSD.
 
-Optional Arguments: 
+Optional Parameter: 
 
- - w / web: URL for download data. 
- - u / user: User name for web access.
- - p / password: Password for web access. 
+ - <code>w / web</code>: URL for download data. 
+ - <code>u / user</code>: User name for web access.
+ - <code>p / password</code>: Password for web access. 
 
-If the parameter <code>w / web</code> is specified, the tool ties to download data from the IBSD webserver using  <code>u / user</code> and  <code>p / password</code>.
+If the parameter <code>w / web</code> is specified, the tool ties to download data from the IBSD webserver using  <code>u / user</code> and  <code>p / password</code>. Downloaded data are stored in the specified input folder before applying the requested data format transformation. 
+
+### IRTlib Player
+
+<code>/r irtlibv01a</code>: Data stored as zip archives as provided by the deployment software IRTlib.
+
+If the parameter <code>w / web</code> is specified, the tool ties to download data from the IRTlib webserver using  <code>k / key</code> as API key. Downloaded data are stored in the specified input folder before applying the requested data format transformation. 
+
+Optional Parameter: 
+ - <code>w / web</code>: URL for download data. 
+ - <code>k / key</code>: API-Key for web access. 
+ - Time offset via <code>a / arguments</code>: It is possible to define <code>?utcoffset=1</code> to specify a time offset. 
 
 ## Output Formats
 
+## Flags & Arguments
 
+Flags: 
 
+ - <code>NUMERICPERSONIDENTIFIER</code>: Possible optimization, if person identifiers are only numbers.
+ - <code>SKIPRELATIVETIMEUPDATE</code>: Skip the update of relative times after reading the data. 
 
+Arguments:
 
+ - <code>personidentifier</code>: Name of the column used for the person identifier
 
