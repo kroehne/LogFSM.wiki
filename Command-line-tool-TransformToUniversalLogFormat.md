@@ -55,6 +55,35 @@ Optional Parameter:
  - <code>k / key</code>: API-Key for web access. 
  - Time offset via <code>a / arguments</code>: It is possible to define <code>?utcoffset=1</code> to specify a time offset. 
 
+### IBFirebase (Experimental)
+
+<code>/r ibfirebase01a</code>: Data stored in a firebase database by an experimental firebase hosting for CBA ItemBuilder items. 
+
+Optional Parameter: 
+
+ - <code>w / web</code>: URL for download data. 
+ - <code>u / user</code>: User name for web access.
+ - <code>p / password</code>: Password for web access. 
+ - <code>k / key</code>: API-Key for web access. 
+
+If the parameter <code>w / web</code> is specified, the tool ties to download data from the IBSD webserver using  <code>u / user</code> and  <code>p / password</code>. Downloaded data are stored in the specified input folder before applying the requested data format transformation. 
+
+### TAO-PCI (Under Development)
+
+<code>/r taopci01a</code>: CSV files exported from TAO using https://github.com/DIPFtba/fastib2pci
+
+### PIAAC R1 (only data from PIAAC Round 1)
+
+<code>/r piaacr1txt01a</code>: TXT files with preprocessed raw log data from https://piaac-logdata.tba-hosting.de
+
+### NEPS-RAP (Outdated)
+
+<code>/r nepsrawv01a</code>: Raw files provided by the assessment platform used in NEPS with RAP ItemBuilder
+
+### CBA ItemBuilder RAP Execution Environment (Outdated)
+
+<code>/r eeibraprawv01a</code>: Data provided by CBA ItemBuilder Execution Environment for RAP ItemBuilder
+
 ## Output Formats
 
 ## Flags & Arguments
