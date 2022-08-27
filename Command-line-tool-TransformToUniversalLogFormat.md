@@ -34,7 +34,7 @@ TransformToUniversalLogFormat -i D:/demo/in/ -z D:/demo/out/zcsv.zip -x D:demo/o
 
 ### ItemBuilder Static Delivery (IBSD)
 
-<pre>/r ibsdraw01a</pre>: Data stored as jsonl files as provided by the online deployment software IBSD.
+<code>/r ibsdraw01a</code>: Data stored as jsonl files as provided by the online deployment software IBSD.
 
 Optional Arguments: 
 
@@ -42,7 +42,7 @@ Optional Arguments:
  - u / user: User name for web access.
  - p / password: Password for web access. 
 
-If the parameter <pre>w / web</pre> is specified, the tool ties to download data from the IBSD webserver using  <pre>u / user</pre> and  <pre>p / password</pre>.
+If the parameter <code>w / web</code> is specified, the tool ties to download data from the IBSD webserver using  <code>u / user</code> and  <code>p / password</code>.
 
 ## Output Formats
 
