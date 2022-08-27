@@ -1,5 +1,3 @@
-# Installation of LogFSM R Package 
-
 ## Outdated Dependencies 
 
 The package LogFSM needs other R packages to work. The `remotes` package takes care of the required dependencies. If required packages are available in a more recent version than they are currently installed, R offers us to update these packages. 
