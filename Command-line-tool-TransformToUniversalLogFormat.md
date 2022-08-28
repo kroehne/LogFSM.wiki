@@ -22,7 +22,7 @@ Finally, further parameters can be specified (optional):
   - <code>m / mask</code>: File filter mask. Only files that match the specified mask will be used (e.g., *.jsonl).
   - <code>v / verbose</code>: Request verbose output messages.
   - <code>e / excludedelements</code>: Element names (i.e., items, units or tasks), that should be ignored.
-  - <code>f / flags</code>: Optional flags to be used for the specific transformation (described in section 'Flags & Arguments' below).
+  - <code>f / flags</code>: Optional flags to be used for the specific transformation (described in section 'Flags & Arguments' below). Multiple flags can be combined using `-` as the separator. 
 
 Example Call:
 
@@ -116,7 +116,6 @@ Optional Parameters:
  
 ### Zipped SPSS
 
-
 <code>q / spss</code>: If a filename is provided to this argument, log data are provided as zip archive with SPSS files. A table listing all log events (<code>Log.sav/code>) and one table for each event type will be provided (<code>Log.{Event Type}.sav</code>).  
 
 Optional Flags:
@@ -130,14 +129,23 @@ Optional Parameters:
 - <code>outputrelativetimeformatstring</code>: Format string used to format relative timestamps (if not specified, the relative time will be reported in total milliseconds)
  
 
-### XES
+### Open-Office XLSX
 
-### XLSX
+<code>o / xlsx</code>: If a filename is provided to this argument, log data are provided as open-office XLSX file. A table listing all log events (sheet <code>Log</code>) and one table for each event type will be provided (sheet <code>Log.{Event Type}</code>).  
 
 Optional Flags:
 
-- <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (sheet 'FlatAndSparseLogDataTable'). 
-- <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (sheet 'Results').  
+- <code>INCLUDEFLAT</code>: Include also the *Flat and Sparse* log data table (<code>FlatAndSparseLogDataTable.sav</code>). 
+- <code>SKIPRESULTS</code>: If not specified, a *Results* table will be created if possible (<code>Results.sav</code>).  
+ 
+### eXtensible Event Stream (XES)
+
+<code>x / xes</code>: If a filename is provided to this argument, log data are provided in the [XES](https://xes-standard.org/) format. No result data are included. By default, the XES file will be a gzip.
+
+Optional Flags:
+
+- <code>SERIALIZERAWXML</code>: Create raw XML file.
+- <code>SERIALIZERAWXMLZIP</code>: Create raw XML file and compress as ZIP. 
 
 ## Flags & Arguments
 
